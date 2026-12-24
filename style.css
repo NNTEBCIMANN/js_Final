@@ -249,7 +249,7 @@ nav{
   font-family: gb;
 }
 #contact p{
-  font-size: 12px;
+  font-size: 10px;
   font-family: ir;
   color: rgb(0, 0, 0, 0.5);
 }
@@ -258,4 +258,101 @@ nav{
   font-size: 15px;
   margin-bottom: 4;
 }
-/* #poster  */
+#poster{
+  position: relative;
+}
+#poster section{
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  right: 0;
+  left: 0;
+  margin: 0 20px;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 40px;
+  background: rgba(22, 22, 22, 0.8);
+  backdrop-filter: blur(15px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  box-shadow:
+    0 40px 50px 20px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+#poster #pstr{
+  display: flex;
+  gap: 45px;
+  padding: 30px 50px;
+  align-items: center;
+  border-right: 1px solid #fff;
+  flex: 1;
+}
+#poster #pstr img{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+#poster #pstr #gg{
+  height: 100%;
+  width: 436px;
+  border-radius: 0;
+  border: 4px solid #fff;
+}
+#poster #info{
+  width: 560px;
+  margin-right: 0;
+}
+#poster #name{
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 45px 40px 25px;
+  border-bottom: 1px solid #fff;
+}
+#poster #name h2{
+  color: #fff;
+  font-size: 24px;
+  font-family: ir;
+  margin-top: 35px;
+  font-weight: 400;
+}
+#poster #name img{
+  width: 40px;
+  height: 40px;
+}
+#poster #desc{
+  border-bottom: 1px solid #fff;
+  padding: 30px 25px;
+}
+#poster #desc h3{
+  font-family: ir;
+  font-size: 15px;
+  margin-bottom: 30px;
+  color: #fff;
+  font-weight: 400;
+}
+#poster #desc #descP{
+  font-family: ir;
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 125px;
+  font-weight: 400;
+}
+#poster #desc span{
+  font-family: ii;
+  font-weight: 400;
+  font-size: 15px;
+  color: #fff;
+}
+#poster #desc p{
+  color: #fff;
+  font-family: ir;
+  font-weight: 400;
+  font-size: 12px;
+}
+#poster #rights{
+  display: flex;
+  align-items: flex-end;
+}
