@@ -284,6 +284,7 @@ nav{
 }
 #poster #pstr{
   display: flex;
+  justify-content: space-between;
   gap: 45px;
   padding: 30px 50px;
   align-items: center;
@@ -297,11 +298,13 @@ nav{
 }
 #poster #pstr #gg{
   height: 100%;
-  width: 436px;
+  flex: 1;
   border-radius: 0;
   border: 4px solid #fff;
 }
 #poster #info{
+  display: flex;
+  flex-direction: column;
   width: 560px;
   margin-right: 0;
 }
@@ -318,7 +321,7 @@ nav{
   margin-top: 35px;
   font-weight: 400;
 }
-#poster #name img{
+#poster #name a{
   width: 40px;
   height: 40px;
 }
@@ -335,7 +338,7 @@ nav{
 }
 #poster #desc #descP{
   font-family: ir;
-  color: #fff;
+  color: rgba(255, 255, 255, 0.9);
   font-size: 15px;
   margin-bottom: 125px;
   font-weight: 400;
@@ -344,10 +347,10 @@ nav{
   font-family: ii;
   font-weight: 400;
   font-size: 15px;
-  color: #fff;
+  color: rgba(255, 255, 255, 0.9);
 }
 #poster #desc p{
-  color: #fff;
+  color: rgba(255, 255, 255, 0.9);
   font-family: ir;
   font-weight: 400;
   font-size: 12px;
@@ -355,4 +358,13 @@ nav{
 #poster #rights{
   display: flex;
   align-items: flex-end;
+  flex: 1;
+  padding: 30px 60px 30px 25px;
+}
+#poster #rights h4{
+  font-family: ir;
+  font-weight: 400;
+  font-size: 12px;
+  margin-right: 50px;
+  color: rgba(255, 255, 255, 0.5);
 }
