@@ -61,4 +61,39 @@
             selectedNumber === posterCount ? 1 : selectedNumber + 1
         );
     }
+
+    const mobilePosters = document.querySelector("#mobPosters");
+    if (mobilePosters) {
+        const posterImages = document.createDocumentFragment();
+
+        for (let number = 1; number <= posterCount; number += 1) {
+            const image = document.createElement("img");
+            image.src = `images/g${number}.png`;
+            image.alt = `${albumTitle} poster ${number}`;
+            image.dataset.posterNumber = number;
+            posterImages.appendChild(image);
+        }
+
+        mobilePosters.replaceChildren(posterImages);
+
+        requestAnimationFrame(() => {
+            const activePoster = mobilePosters.querySelector(
+                `[data-poster-number="${selectedNumber}"]`
+            );
+            if (!activePoster) return;
+
+            const centeredScroll =
+                mobilePosters.scrollLeft +
+                activePoster.getBoundingClientRect().left -
+                mobilePosters.getBoundingClientRect().left -
+                (mobilePosters.clientWidth - activePoster.offsetWidth) / 2;
+            const maxScroll =
+                mobilePosters.scrollWidth - mobilePosters.clientWidth;
+
+            mobilePosters.scrollLeft = Math.max(
+                0,
+                Math.min(centeredScroll, maxScroll)
+            );
+        });
+    }
 })();

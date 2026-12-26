@@ -55,6 +55,9 @@ nav{
 #active::marker{
   color: white;
 }
+#poster #mobile{
+  display: none;
+}
 #index ul {
   position: relative;
   isolation: isolate;
@@ -261,7 +264,7 @@ nav{
 #poster{
   position: relative;
 }
-#poster section{
+#poster #pc{
   position: absolute;
   z-index: 3;
   top: 0;
@@ -369,162 +372,190 @@ nav{
   color: rgba(255, 255, 255, 0.5);
 }
 @media (max-width: 402px){
-  main{
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1px;
-    width: 100%;
-  }
-  .card{
-    width: auto;
-    height: auto;
-    aspect-ratio: 159 / 183;
-  }
-  .card > a{
-    display: flex;
-    width: 100%;
-    height: 100%;
-    justify-content: center;
-    align-items: center;
-  }
-  .card img{
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-  }
-  nav{
-    position: fixed;
-    z-index: 10;
-    width: 244px;
-    bottom: 45px;
-  }
-  nav ul{
-    list-style: none;
-  }
-  #index nav ul{
-    width: 100%;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 20px 50px;
-    border-radius: 50px;
-  }
-  #about nav,
-  #contact nav{
-    width: 244px;
-    height: 198px;
-    padding: 20px 25px;
-    border-radius: 50px;
-    gap: 0;
-  }
+main{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  width: 100%;
+}
+.card{
+  width: auto;
+  height: auto;
+  aspect-ratio: 159 / 183;
+}
+.card > a{
+  display: flex;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.card img{
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+nav{
+  position: fixed;
+  z-index: 10;
+  width: 244px;
+  bottom: 45px;
+}
+nav ul{
+  list-style: none;
+}
+#poster #pc{
+  display: none;
+}
+#index nav ul{
+  width: 100%;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 50px;
+  border-radius: 50px;
+}
+#about nav,
+#contact nav{
+  width: 244px;
+  height: 198px;
+  padding: 20px 25px;
+  border-radius: 50px;
+  gap: 0;
+}
 
-  #about nav h2,
-  #contact nav h2{
-    font-size: 12px;
-    margin-bottom: 20px;
-  }
-  #about #firstP{
-    display: block;
-    font-size: 10px;
-    margin-bottom: 40px;
-    width: fit-content;
-  }
-  #contact nav > p,
-  #about nav p{
-    display: none;
-  }
-  #about nav ul, 
-  #contact nav ul{
-    gap: 20px;
-    padding: 0;
-  }
-  #contact nav ul{
-    margin: 40px auto 0;
-  }
-  #contact .socials p{
-    font-size: 10px;
-  }
-  #contact .socials img{
-    width: 15px;
-  }
-  #poster footer section{
-    position: fixed;
-    /* inset: 68px 12px 24px; */
-    height: 100%;
-    margin: 0;
-    flex-direction: column;
-    border-radius: 0;
-  }
-  #poster #pstr{
-    flex: 0 0 42%;
-    min-height: 190px;
-    width: 100%;
-    gap: 12px;
-    padding: 12px;
-    border-right: 0;
-    border-bottom: 1px solid #fff;
-  }
-  #poster #pstr > a{
-    display: flex;
-    flex: 0 0 32px;
-    width: 32px;
-    height: 32px;
-    align-items: center;
-    justify-content: center;
-  }
-  #poster #pstr img{
-    width: 32px;
-    height: 32px;
-  }
-  #poster #pstr #gg{
-    min-width: 0;
-    height: 100%;
-    object-fit: contain;
-  }
-  #poster #info{
-    flex: 1;
-    width: 100%;
-    min-height: 0;
-    overflow-y: auto;
-  }
-  #poster #name{
-    align-items: center;
-    padding: 15px;
-  }
-  #poster #name h2{
-    margin-top: 0;
-    font-size: 18px;
-  }
-  #poster #name a{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  #poster #name a img{
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-  }
-  #poster #desc{
-    padding: 15px;
-  }
-  #poster #desc h3{
-    margin-bottom: 12px;
-  }
-  #poster #desc #descP{
-    margin-bottom: 20px;
-    font-size: 14px;
-  }
-  #poster #rights{
-    flex: 0 0 auto;
-    align-items: center;
-    padding: 15px;
-  }
-  #poster #rights h4{
-    flex: 1;
-    margin-right: 12px;
-  }
-  #poster #rights img{
-    max-width: 70px;
-    height: auto;
-  }
+#about nav h2,
+#contact nav h2{
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+#about #firstP{
+  display: block;
+  font-size: 10px;
+  margin-bottom: 40px;
+  width: fit-content;
+}
+#contact nav > p,
+#about nav p{
+  display: none;
+}
+#about nav ul, 
+#contact nav ul{
+  gap: 20px;
+  padding: 0;
+}
+#contact nav ul{
+  margin: 40px auto 0;
+}
+#contact .socials p{
+  font-size: 10px;
+}
+#contact .socials img{
+  width: 15px;
+}
+#poster #mobile{
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 3;
+  height: 100vh;
+  width: 100%;
+  flex-direction: column;
+  background: rgba(22, 22, 22, 0.8);
+  backdrop-filter: blur(15px) saturate(180%);
+  -webkit-backdrop-filter: blur(25px) saturate(180%);
+  box-shadow:
+    0 40px 50px 20px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+#poster #mobName{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  padding-bottom: 15px;
+}
+#poster #mobName a{
+  position: absolute;
+  width: 20px;
+  height: 27px;
+  top: 40px;
+  left: 30px;
+}
+#poster #mobName > img{
+  width: fit-content;
+  height: fit-content;
+  margin-bottom: 45px;
+}
+#poster #mobName h2{
+  color: #fff;
+  font-family: gr;
+  font-weight: 400;
+  font-size: 20px;
+}
+#poster #mobPosters{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 58px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-inline: max(0px, calc((100% - 228px) / 2));
+  touch-action: pan-x;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  margin-bottom: 40px;
+}
+#poster #mobPosters::-webkit-scrollbar{
+  display: none;
+}
+#poster #mobPosters img{
+  width: 228px;
+  height: 412px;
+  flex: 0 0 228px;
+  scroll-snap-align: center;
+  border: 1px solid #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.65);
+}
+#poster #mobDesc{
+  display: flex;
+  flex-direction: column;
+  padding: 0 40px 50px;
+}
+#poster #mobDesc h3{
+  color: #fff;
+  font-family: ir;
+  font-size: 12px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+#poster #mobDesc p{
+  color: #fff;
+  font-family: ir;
+  font-size: 12px;
+  font-weight: 400;
+  margin-bottom: 35px;
+}
+#poster #mobDesc span{
+  color: #fff;
+  font-family: ii;
+  font-size: 12px;
+  font-weight: 400;
+}
+#poster #mobDesc h4{
+  color: #fff;
+  font-family: ir;
+  font-size: 10px;
+  font-weight: 400;
+}
+#poster #mobile h5{
+  color: rgba(255, 255, 255, 0.35);
+  font-family: ir;
+  font-size: 10px;
+  font-weight: 400;
+  padding: 30px 55px 40px;
+  border-top: 1px solid #fff;
+}
 }
